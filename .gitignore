@@ -1,0 +1,67 @@
+# ========================
+#  Terraform state
+# ========================
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+
+# State lock file
+.terraform.tfstate.lock.info
+
+# ========================
+#  Terraform working dir
+# ========================
+.terraform/
+.terraform.lock.hcl
+
+# ========================
+#  Plany (mogą zawierać sekrety)
+# ========================
+*.tfplan
+*.plan
+
+# ========================
+#  Zmienne z sekretami
+# ========================
+*.tfvars
+*.tfvars.json
+
+# Wyjątek — przykładowy plik bez sekretów możesz commitować
+!example.tfvars
+!*.tfvars.example
+
+# ========================
+#  Logi i debug
+# ========================
+crash.log
+crash.*.log
+*.log
+
+# ========================
+#  Klucze i certyfikaty
+# ========================
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_rsa.pub
+*.ssh
+
+# ========================
+#  Pliki IDE / OS
+# ========================
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ========================
+#  Override files
+# ========================
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
